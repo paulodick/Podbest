@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Mail, Send, Copy, Check, Sparkles, Building2, User, MessageSquare, Radio, PhoneCall } from 'lucide-react';
 import { PODBEST_LINKS } from '../data/podcastData';
+import { track } from '../lib/tracking';
 
 export const PartnershipSection: React.FC = () => {
   const [name, setName] = useState('');
@@ -31,6 +32,7 @@ export const PartnershipSection: React.FC = () => {
     const body = encodeURIComponent(
       `Nome: ${name}\nE-mail: ${email}\nOrganização / Especialidade: ${organization}\nTipo: ${proposalType}\n\nDetalhes da Proposta:\n${message}\n`
     );
+    track('form_submit_mailto', { link_content: proposalType });
     window.location.href = `mailto:${PODBEST_LINKS.email}?subject=${subject}&body=${body}`;
   };
 
