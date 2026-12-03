@@ -41,7 +41,7 @@ export const AboutSection: React.FC = () => {
             </div>
 
             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-white tracking-tight mb-4 sm:mb-6 leading-tight">
-              Um espaço independente para quem constrói o{' '}
+              Um espaço de conversa para quem constrói o{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-400">
                 futuro da saúde
               </span>
