@@ -1,0 +1,6 @@
+{
+  "name": "PodBest - Saúde, Inovação e Tecnologia Médica",
+  "description": "Landing page oficial do PodBest, o podcast sobre saúde, medicina, inovação e tecnologia médica que conecta quem transforma o setor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
