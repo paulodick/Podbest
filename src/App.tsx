@@ -2,6 +2,7 @@ import React from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { AboutSection } from './components/AboutSection';
+import { HostSection } from './components/HostSection';
 import { FeaturedVideo } from './components/FeaturedVideo';
 import { EpisodesSection } from './components/EpisodesSection';
 import { StudioSection } from './components/StudioSection';
@@ -22,6 +23,9 @@ export default function App() {
 
         {/* 2. Seção institucional do PodBest com foto real dos dois participantes gravando */}
         <AboutSection />
+
+        {/* 2.1 Quem apresenta o PodBest e link para a Best Medical */}
+        <HostSection />
 
         {/* 3. Vídeo de apresentação e episódio em destaque */}
         <FeaturedVideo />
