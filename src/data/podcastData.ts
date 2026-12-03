@@ -41,6 +41,11 @@ export const PODBEST_LINKS = {
   mailto: 'mailto:Podbest2@gmail.com?subject=Contato%20PodBest',
 };
 
+// Link para o site da Best Medical, com UTMs para medir o caminho Podbest -> Best Medical.
+// utm_content identifica o ponto da página em que o clique aconteceu.
+export const bestMedicalUrl = (content: string) =>
+  `https://www.bestmedical.com.br/?utm_source=podbest&utm_medium=referral&utm_campaign=podbest-site-202612&utm_content=${content}`;
+
 export const PODBEST_PILLARS = [
   {
     id: 'p1',

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Mail, Youtube, Instagram, Copy, Check, ArrowUp, Sparkles, Heart } from 'lucide-react';
-import { PODBEST_LINKS } from '../data/podcastData';
+import { PODBEST_LINKS, bestMedicalUrl } from '../data/podcastData';
 
 export const Footer: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -35,6 +35,19 @@ export const Footer: React.FC = () => {
 
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed mb-6 max-w-sm">
               Um podcast dedicado à saúde, medicina, inovação clínica e tecnologia médica, conectando as personalidades que transformam o setor no Brasil.
+            </p>
+
+            <p className="text-xs text-slate-400 leading-relaxed mb-6 max-w-sm">
+              O PodBest é um projeto da{' '}
+              <a
+                href={bestMedicalUrl('rodape')}
+                target="_blank"
+                rel="noopener"
+                className="text-cyan-300 hover:text-cyan-200 underline underline-offset-2"
+              >
+                Best Medical
+              </a>
+              .
             </p>
 
             <div className="flex items-center gap-3">
@@ -82,6 +95,11 @@ export const Footer: React.FC = () => {
               <li>
                 <a href="#proposta" className="hover:text-cyan-300 transition-colors">
                   Apresentação &amp; Proposta
+                </a>
+              </li>
+              <li>
+                <a href="#apresentador" className="hover:text-cyan-300 transition-colors">
+                  Quem apresenta
                 </a>
               </li>
               <li>
